@@ -1,13 +1,10 @@
-盛大传奇时代擦拭
-撒旦发射点faasd阿斯顿
+(''')
 
-阿斯蒂芬
-阿斯顿
-阿斯顿
-阿斯顿
-阿斯顿
-阿斯顿
-撒旦
-阿斯顿
-阿斯顿
-阿斯顿
+     public static void main(String[] args) {
+        JavaJmeter javaJmeter=new JavaJmeter();
+        int a=javaJmeter.test();
+        System.out.println(a);
+        MD5Util mD5Util=new MD5Util();
+        String md5str=mD5Util.test();
+      }
+(''')
